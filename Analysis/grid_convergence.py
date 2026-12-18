@@ -5,7 +5,7 @@ import pandas as pd
 from pathlib import Path
 
 import sys
-sys.path.append("../BB84keyrate/scripts")
+sys.path.append("../QKDkeyrate/scripts")
 from BB84keyrate import rateBB84
 
 # -----------------------
@@ -37,7 +37,14 @@ nval = 10**8
 qberthresh = 0.025
 esound = 1e-10
 n_ref_p = 100     #number of tangent lines for underestimator
-n_range = np.arange(0, 100, 10)  #size of grid (nxn)
+
+# Nested grid sizes
+n0 = 3
+n_range = np.array([
+    2**k * (n0 - 1) + 1
+    for k in range(8)
+])  #grid size for grid search
+
 file_path = Path(__file__).parent.parent / "Data" / "grid_converge_result.csv"
 # -----------------------
 # Run computation

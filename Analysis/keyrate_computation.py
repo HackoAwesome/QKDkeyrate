@@ -5,7 +5,7 @@ import pandas as pd
 from pathlib import Path
 
 import sys
-sys.path.append("../BB84keyrate/scripts")
+sys.path.append("../QKDkeyrate/scripts")
 from BB84keyrate import rateBB84
 
 # -----------------------

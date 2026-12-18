@@ -4,7 +4,7 @@ from functools import partial
 import pandas as pd
 
 import sys
-sys.path.append("../BB84keyrate/scripts")
+sys.path.append("../QKDkeyrate/scripts")
 from BB84keyrate import keyrate
 
 n = 10**8
